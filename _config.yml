@@ -1,0 +1,15 @@
+title: MLSys Colloquium
+description: Weekly MLSys Colloquium, Spring 2026
+baseurl: ""
+url: ""
+markdown: kramdown
+collections:
+  talks:
+    output: true
+    permalink: /talks/:path/
+defaults:
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
