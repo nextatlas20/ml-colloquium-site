@@ -5,6 +5,6 @@ affiliation: "Adobe Research"
 date: 2026-02-17
 time: "14:00"
 room: "B-201"
-status: tentative
+status: confirmed
 abstract: "Deployment lessons from serving speculative decoding at scale, including acceptance-rate drift and batching interactions."
 ---
